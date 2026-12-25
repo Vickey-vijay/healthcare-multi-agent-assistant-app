@@ -1,0 +1,13 @@
+{
+ "offline_local_mode": {
+  "status": 200,
+  "provider": "local",
+  "seconds": 2.3,
+  "reply_words": 41
+ },
+ "offline_online_mode": {
+  "status": 503,
+  "message": "Cannot reach the AI service. Please check the internet connection and try again.",
+  "code": "model"
+ }
+}

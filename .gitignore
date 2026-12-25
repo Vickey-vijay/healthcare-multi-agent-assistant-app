@@ -1,0 +1,15 @@
+.env
+.venv/
+node_modules/
+*.log
+__pycache__/
+.pytest_cache/
+data/
+*.db
+midsem/project/eval/results/*.console.txt
+midsem/project/eval/results/midsem_run1.*
+midsem/project/eval/results/midsem_run2.*
+finalsem/project/eval/results/*.console.txt
+finalsem/project/eval/results/final_local_run1.*
+finalsem/project/eval/results/final_local_run2.*
+
